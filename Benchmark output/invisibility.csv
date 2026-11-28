@@ -1,0 +1,121 @@
+method,image,psnr_db,ssim
+LSB,01_alpine_lake,95.33,1.0
+LSB,02_neon_city,95.33,1.0
+LSB,03_spiderweb,94.78,1.0
+LSB,04_forest_cabin,96.67,1.0
+LSB,05_coral_reef,94.53,1.0
+LSB,06_lighthouse,97.09,1.0
+LSB,07_snow_leopard,94.3,1.0
+LSB,08_falcon,95.95,1.0
+LSB,09_canyon,97.09,1.0
+LSB,10_gorge,95.63,1.0
+LSB,11_meadow,96.3,1.0
+LSB,12_terrace,94.78,1.0
+LSB,13_boutique,95.33,1.0
+LSB,14_potter_hands,95.63,1.0
+LSB,15_woodworker_hands,94.53,1.0
+LSB,16_bakery_exterior,94.53,1.0
+LSB,17_bakery_interior,95.05,1.0
+LSB,18_artisan_portrait,95.33,1.0
+LSB,19_baby_animals,94.78,1.0
+LSB,20_street_scene,94.78,1.0
+DCT,01_alpine_lake,37.31,0.9856
+DCT,02_neon_city,38.61,0.9864
+DCT,03_spiderweb,39.04,0.9863
+DCT,04_forest_cabin,35.3,0.984
+DCT,05_coral_reef,34.99,0.9856
+DCT,06_lighthouse,38.83,0.9823
+DCT,07_snow_leopard,38.99,0.9917
+DCT,08_falcon,42.1,0.9937
+DCT,09_canyon,40.78,0.983
+DCT,10_gorge,35.65,0.979
+DCT,11_meadow,35.77,0.9795
+DCT,12_terrace,34.42,0.9844
+DCT,13_boutique,36.44,0.986
+DCT,14_potter_hands,43.97,0.9925
+DCT,15_woodworker_hands,42.32,0.991
+DCT,16_bakery_exterior,37.27,0.9848
+DCT,17_bakery_interior,37.2,0.988
+DCT,18_artisan_portrait,40.8,0.9915
+DCT,19_baby_animals,36.16,0.9877
+DCT,20_street_scene,34.15,0.9827
+DWT,01_alpine_lake,38.47,0.9609
+DWT,02_neon_city,38.65,0.9532
+DWT,03_spiderweb,38.53,0.9507
+DWT,04_forest_cabin,38.48,0.9896
+DWT,05_coral_reef,38.54,0.9703
+DWT,06_lighthouse,38.48,0.9416
+DWT,07_snow_leopard,38.47,0.9739
+DWT,08_falcon,38.47,0.9218
+DWT,09_canyon,38.48,0.954
+DWT,10_gorge,38.48,0.9798
+DWT,11_meadow,38.51,0.9679
+DWT,12_terrace,38.5,0.9728
+DWT,13_boutique,38.5,0.96
+DWT,14_potter_hands,38.47,0.9464
+DWT,15_woodworker_hands,38.53,0.9441
+DWT,16_bakery_exterior,38.49,0.9667
+DWT,17_bakery_interior,38.56,0.9744
+DWT,18_artisan_portrait,38.5,0.9565
+DWT,19_baby_animals,38.54,0.9734
+DWT,20_street_scene,38.48,0.98
+DWT-DCT-SVD,01_alpine_lake,37.84,0.9779
+DWT-DCT-SVD,02_neon_city,38.06,0.9617
+DWT-DCT-SVD,03_spiderweb,38.07,0.9695
+DWT-DCT-SVD,04_forest_cabin,38.03,0.9937
+DWT-DCT-SVD,05_coral_reef,37.93,0.9788
+DWT-DCT-SVD,06_lighthouse,38.0,0.9679
+DWT-DCT-SVD,07_snow_leopard,37.92,0.9849
+DWT-DCT-SVD,08_falcon,38.05,0.9597
+DWT-DCT-SVD,09_canyon,38.14,0.975
+DWT-DCT-SVD,10_gorge,37.98,0.9876
+DWT-DCT-SVD,11_meadow,38.05,0.9809
+DWT-DCT-SVD,12_terrace,38.07,0.985
+DWT-DCT-SVD,13_boutique,37.85,0.9768
+DWT-DCT-SVD,14_potter_hands,37.86,0.9692
+DWT-DCT-SVD,15_woodworker_hands,38.14,0.9639
+DWT-DCT-SVD,16_bakery_exterior,38.15,0.9803
+DWT-DCT-SVD,17_bakery_interior,37.97,0.9806
+DWT-DCT-SVD,18_artisan_portrait,37.97,0.9733
+DWT-DCT-SVD,19_baby_animals,37.97,0.9784
+DWT-DCT-SVD,20_street_scene,38.03,0.9883
+HiDDeN (combined-noise),01_alpine_lake,36.36,0.9862
+HiDDeN (combined-noise),02_neon_city,37.77,0.9769
+HiDDeN (combined-noise),03_spiderweb,38.97,0.9855
+HiDDeN (combined-noise),04_forest_cabin,36.07,0.9893
+HiDDeN (combined-noise),05_coral_reef,35.95,0.9636
+HiDDeN (combined-noise),06_lighthouse,37.56,0.9766
+HiDDeN (combined-noise),07_snow_leopard,36.94,0.9918
+HiDDeN (combined-noise),08_falcon,40.5,0.993
+HiDDeN (combined-noise),09_canyon,38.24,0.9769
+HiDDeN (combined-noise),10_gorge,36.87,0.985
+HiDDeN (combined-noise),11_meadow,36.57,0.9842
+HiDDeN (combined-noise),12_terrace,36.92,0.9912
+HiDDeN (combined-noise),13_boutique,39.35,0.9923
+HiDDeN (combined-noise),14_potter_hands,40.57,0.9891
+HiDDeN (combined-noise),15_woodworker_hands,38.6,0.9808
+HiDDeN (combined-noise),16_bakery_exterior,38.55,0.9888
+HiDDeN (combined-noise),17_bakery_interior,39.55,0.9903
+HiDDeN (combined-noise),18_artisan_portrait,39.76,0.9903
+HiDDeN (combined-noise),19_baby_animals,38.27,0.9858
+HiDDeN (combined-noise),20_street_scene,36.65,0.9893
+HiDDeN (jpeg-compression),01_alpine_lake,37.84,0.9834
+HiDDeN (jpeg-compression),02_neon_city,36.77,0.9697
+HiDDeN (jpeg-compression),03_spiderweb,38.6,0.9823
+HiDDeN (jpeg-compression),04_forest_cabin,36.15,0.9867
+HiDDeN (jpeg-compression),05_coral_reef,35.77,0.9754
+HiDDeN (jpeg-compression),06_lighthouse,37.82,0.9746
+HiDDeN (jpeg-compression),07_snow_leopard,39.35,0.9912
+HiDDeN (jpeg-compression),08_falcon,41.92,0.9901
+HiDDeN (jpeg-compression),09_canyon,38.9,0.9774
+HiDDeN (jpeg-compression),10_gorge,36.19,0.981
+HiDDeN (jpeg-compression),11_meadow,35.78,0.9771
+HiDDeN (jpeg-compression),12_terrace,36.13,0.9865
+HiDDeN (jpeg-compression),13_boutique,38.68,0.9874
+HiDDeN (jpeg-compression),14_potter_hands,41.44,0.9868
+HiDDeN (jpeg-compression),15_woodworker_hands,40.37,0.9808
+HiDDeN (jpeg-compression),16_bakery_exterior,38.52,0.9861
+HiDDeN (jpeg-compression),17_bakery_interior,37.47,0.9809
+HiDDeN (jpeg-compression),18_artisan_portrait,39.69,0.9845
+HiDDeN (jpeg-compression),19_baby_animals,37.44,0.9832
+HiDDeN (jpeg-compression),20_street_scene,35.19,0.9845

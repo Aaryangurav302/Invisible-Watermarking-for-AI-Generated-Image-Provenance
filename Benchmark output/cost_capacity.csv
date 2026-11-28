@@ -1,0 +1,7 @@
+method,strength,tuning_note,payload_bits_L,blind,threshold_T,theoretical_fpr_at_T,embed_ms,detect_ms
+LSB,n/a,no strength parameter (fixed +/-1 grey level),30,True,28,4.34e-07,24.8,0.0
+DCT,alpha = 0.3687,,30,True,28,4.34e-07,11.0,4.4
+DWT,alpha = 7.33,,30,True,28,4.34e-07,15.3,6.8
+DWT-DCT-SVD,Delta = 67.3,,30,True,28,4.34e-07,21.9,14.7
+HiDDeN (combined-noise),strength = 0.484,,30,True,28,4.34e-07,392.3,544.8
+HiDDeN (jpeg-compression),strength = 0.5099,,30,True,28,4.34e-07,299.0,417.8

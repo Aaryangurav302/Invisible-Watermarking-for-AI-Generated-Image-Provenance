@@ -1,0 +1,33 @@
+# Whitelist: ignore everything, then allow only what matters.
+/*
+!/.gitignore
+!/requirements.txt
+!/push_to_github.ps1
+!/PROJECT_CONTEXT.md
+!/*.py
+
+# Test images (needed to reproduce results)
+!/input\ images/
+
+# Pretrained HiDDeN checkpoints + method schematics
+!/asset/
+
+# Latest benchmark results only (tables, summary, heatmap - not the watermarked image dumps)
+!/Benchmark\ output/
+/Benchmark\ output/watermarked/
+/Benchmark\ output/run.log
+
+# Paper build scripts only (no drafts / docx / pdf)
+!/paper/
+/paper/*
+!/paper/build/
+/paper/build/template_unpacked/
+
+# Always-ignored junk
+__pycache__/
+*.pyc
+~$*
+.venv/
+venv/
+.DS_Store
+Thumbs.db

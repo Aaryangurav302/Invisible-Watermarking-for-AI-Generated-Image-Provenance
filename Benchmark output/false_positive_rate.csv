@@ -1,0 +1,7 @@
+method,negatives,trials,false_positives,empirical_fpr,note
+LSB,20,100,0,0.0,
+DCT,20,100,0,0.0,
+DWT,20,100,0,0.0,
+DWT-DCT-SVD,20,100,0,0.0,
+HiDDeN (combined-noise),20,100,0,0.0,
+HiDDeN (jpeg-compression),20,100,0,0.0,
