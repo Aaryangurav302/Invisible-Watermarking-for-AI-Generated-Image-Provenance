@@ -22,6 +22,7 @@ $answer = Read-Host "`nProceed with commit and push? (y/n)"
 if ($answer -ne "y") { Write-Host "Aborted."; exit 1 }
 
 git commit -m $Message
+if ($LASTEXITCODE -ne 0) { Write-Host "Commit failed - fix the error above, then rerun." -ForegroundColor Red; exit 1 }
 
 $remotes = git remote
 if ($remotes -contains "origin") {
